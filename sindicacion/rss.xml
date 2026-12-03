@@ -1,31 +1,49 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<?xml version="1.0" encoding="UTF-8"?> <!-- Declaración estándar de documento XML con codificación para tildes y ñ -->
+<rss version="2.0">
     <channel>
+        <!-- Prólogo -->
         <title>CR7 G.O.A.T — Registro Histórico Oficial</title>
-        <link>https://gopoda.github.io/Cr7-GOAT/index.html</link>
-        <description>Historia, etapas y estadísticas oficiales de Cristiano Ronaldo.</description>
+        <link>https://gopoda.github.io/Cr7-GOAT/</link>
+        <description>Historia, etapas y estadísticas oficiales de Cristiano Ronaldo</description>
+        <category>deportes/futbol/estadisticas</category>
+        <copyright>1º ASIR - LMSGI</copyright>
+        <image>
+            <url>https://gopoda.github.io/Cr7-GOAT/imagenes/cat_inicio.jpg</url>
+            <title>CR7 G.O.A.T — Registro Histórico Oficial</title>
+            <link>https://gopoda.github.io/Cr7-GOAT/</link>
+            <width>30</width>
+            <height>30</height>
+        </image>
         <language>es-es</language>
-        <category>Inicio</category>
-        <category>Goles y Métricas</category>
-        <lastBuildDate>Fri, 13 Nov 2026 12:50:00 +0100</lastBuildDate>
-        <atom:link href="https://gopoda.github.io/Cr7-GOAT/sindicacion/rss.xml" rel="self" type="application/rss+xml" />
+        <lastBuildDate>Fri, 27 Nov 2026 11:15:00 +0100</lastBuildDate> <!-- Fecha de última actualización del canal en formato RFC-822 -->
+        <webMaster>Daniel Gómez Pozo</webMaster>
 
+        <!-- Noticias del canal -->
         <item>
             <title>Inicio — Historia y Etapas por Club</title>
-            <link>https://gopoda.github.io/Cr7-GOAT/index.html</link>
             <description>Resumen general de la carrera de Cristiano Ronaldo y recorrido completo por Sporting CP, Manchester United, Real Madrid, Juventus, Al-Nassr y la Selección de Portugal.</description>
-            <category>Inicio</category>
-            <guid>https://gopoda.github.io/Cr7-GOAT/index.html</guid>
-            <pubDate>Thu, 12 Nov 2026 10:00:00 +0100</pubDate>
+            <link>https://gopoda.github.io/Cr7-GOAT/index.html</link>
+            <author>Daniel Gómez Pozo</author>
+            <category>inicio</category>
+            <pubDate>Thu, 12 Nov 2026 10:00:00 +0100</pubDate> <!-- pubDate = fecha y hora de publicación de la noticia (formato RFC-822) -->
         </item>
 
         <item>
             <title>Goles y Métricas — Estadísticas Oficiales</title>
+            <description>Desglose analítico por zona de remate, tipo de jugada, distribución por equipos y partidos con múltiples goles.</description>
             <link>https://gopoda.github.io/Cr7-GOAT/goles.html</link>
-            <description>Desglose analítico por superficie de remate, tipo de jugada, distribución por equipos, partidos con múltiples goles y métricas biomecánicas.</description>
-            <category>Goles y Métricas</category>
-            <guid>https://gopoda.github.io/Cr7-GOAT/goles.html</guid>
+            <author>Daniel Gómez Pozo</author>
+            <category>goles</category>
             <pubDate>Fri, 13 Nov 2026 12:00:00 +0100</pubDate>
+        </item>
+
+        <item>
+            <title>Palmarés Oficial — Títulos y Récords</title>
+            <description>Trofeos colectivos de clubes, títulos con la Selección de Portugal, galardones individuales y récords históricos mundiales.</description>
+            <link>https://gopoda.github.io/Cr7-GOAT/palmares.html</link>
+            <author>Daniel Gómez Pozo</author>
+            <category>palmares</category>
+            <pubDate>Fri, 27 Nov 2026 11:15:00 +0100</pubDate>
         </item>
     </channel>
 </rss>

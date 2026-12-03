@@ -1,32 +1,57 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
+<?xml version="1.0" encoding="UTF-8"?> <!-- Declaración estándar de documento XML con codificación para tildes y ñ -->
+<!-- xmlns = espacio de nombres oficial que identifica el estándar Atom 1.0; xml:base = ruta raíz base para rutas relativas -->
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es" xml:base="https://gopoda.github.io/Cr7-GOAT/">
+    <id>https://gopoda.github.io/Cr7-GOAT/</id> <!-- Identificador único global obligatorio del canal Atom -->
     <title>CR7 G.O.A.T — Registro Histórico Oficial</title>
-    <subtitle>Historia, etapas y estadísticas oficiales de Cristiano Ronaldo.</subtitle>
-    <link href="https://gopoda.github.io/Cr7-GOAT/sindicacion/atom.xml" rel="self" type="application/atom+xml"/>
-    <link href="https://gopoda.github.io/Cr7-GOAT/index.html" rel="alternate" type="text/html"/>
-    <id>https://gopoda.github.io/Cr7-GOAT/</id>
-    <updated>2026-11-13T11:50:00Z</updated>
+    <updated>2026-11-27T11:15:00+01:00</updated> <!-- Fecha y hora de última actualización en formato ISO-8601 -->
+    <!-- rel="self" = enlace al propio archivo XML; href = URL de destino -->
+    <link rel="self" href="https://gopoda.github.io/Cr7-GOAT/sindicacion/atom.xml"/>
+    <!-- rel="alternate" = enlace a la versión web HTML equivalente -->
+    <link rel="alternate" href="https://gopoda.github.io/Cr7-GOAT/index.html"/>
     <author>
-        <name>Registro Histórico CR7</name>
+        <name>Daniel Gómez Pozo</name>
+        <email>gopoda_aliesma@iesmedinaazahara.es</email>
     </author>
-    <category term="inicio" label="Inicio"/>
-    <category term="goles" label="Goles y Métricas"/>
+    <category term="Estadísticas y trayectoria CR7"/>
+    <contributor>
+        <name>Daniel Gómez Pozo</name>
+        <email>gopoda_aliesma@iesmedinaazahara.es</email>
+    </contributor>
+    <logo>imagenes/cat_inicio.jpg</logo>
 
     <entry>
-        <title>Inicio — Historia y Etapas por Club</title>
-        <link rel="alternate" type="text/html" href="https://gopoda.github.io/Cr7-GOAT/index.html"/>
         <id>https://gopoda.github.io/Cr7-GOAT/index.html</id>
-        <updated>2026-11-12T09:00:00Z</updated>
-        <category term="inicio" label="Inicio"/>
+        <title>Inicio — Historia y Etapas por Club</title>
+        <updated>2026-11-12T10:00:00+01:00</updated>
+        <author>
+            <name>Daniel Gómez Pozo</name>
+            <email>gopoda_aliesma@iesmedinaazahara.es</email>
+        </author>
         <summary>Resumen general de la carrera de Cristiano Ronaldo y recorrido completo por Sporting CP, Manchester United, Real Madrid, Juventus, Al-Nassr y la Selección de Portugal.</summary>
+        <link rel="alternate" href="https://gopoda.github.io/Cr7-GOAT/index.html"/>
     </entry>
 
     <entry>
-        <title>Goles y Métricas — Estadísticas Oficiales</title>
-        <link rel="alternate" type="text/html" href="https://gopoda.github.io/Cr7-GOAT/goles.html"/>
         <id>https://gopoda.github.io/Cr7-GOAT/goles.html</id>
-        <updated>2026-11-13T11:00:00Z</updated>
-        <category term="goles" label="Goles y Métricas"/>
-        <summary>Desglose analítico por superficie de remate, tipo de jugada, distribución por equipos, partidos con múltiples goles y métricas biomecánicas.</summary>
+        <title>Goles y Métricas — Estadísticas Oficiales</title>
+        <updated>2026-11-13T12:00:00+01:00</updated>
+        <author>
+            <name>Daniel Gómez Pozo</name>
+            <email>gopoda_aliesma@iesmedinaazahara.es</email>
+        </author>
+        <summary>Desglose analítico por zona de remate, tipo de jugada, distribución por equipos y partidos con múltiples goles.</summary>
+        <link rel="alternate" href="https://gopoda.github.io/Cr7-GOAT/goles.html"/>
+    </entry>
+
+    <entry>
+        <id>https://gopoda.github.io/Cr7-GOAT/palmares.html</id>
+        <title>Palmarés Oficial — Títulos y Récords</title>
+        <updated>2026-11-27T11:15:00+01:00</updated>
+        <author>
+            <name>Daniel Gómez Pozo</name>
+            <email>gopoda_aliesma@iesmedinaazahara.es</email>
+        </author>
+        <summary>Trofeos colectivos de clubes, títulos con la Selección de Portugal, galardones individuales y récords históricos mundiales.</summary>
+        <link rel="alternate" href="https://gopoda.github.io/Cr7-GOAT/palmares.html"/>
     </entry>
 </feed>

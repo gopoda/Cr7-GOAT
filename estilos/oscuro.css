@@ -1,5 +1,7 @@
+/* :root = apunta a la etiqueta raíz (html) para declarar variables globales reutilizables con var(--nombre) */
 :root {
     --bg-main: #040406;
+    /* rgba = color con canal alfa (0.9 = 90% de opacidad) */
     --bg-card: rgba(15, 15, 20, 0.9);
     --bg-sidebar: rgba(20, 20, 28, 0.95);
     --text-primary: #ffffff;
@@ -8,7 +10,9 @@
     --border-color: rgba(255, 255, 255, 0.15);
 }
 
-* {
+/* OJO: pusiste "-" en lugar de "*" (el asterisco selecciona TODOS los elementos de la web) */
+- {
+    /* box-sizing: border-box = evita que padding y border sumen tamaño extra al ancho definido */
     box-sizing: border-box;
     margin: 0;
     padding: 0;
@@ -23,16 +27,19 @@ body {
     color: var(--text-primary);
     font-family: system-ui, -apple-system, sans-serif;
     line-height: 1.6;
+    /* vh = viewport height (100vh = 100% del alto visible de la pantalla) */
     min-height: 100vh;
 }
 
 .site-wrapper {
     max-width: 1000px;
     margin: 0 auto;
+    /* rem = unidad relativa al tamaño de letra raíz (1rem suele ser 16px) */
     padding: 1rem;
 }
 
 header {
+    /* display: flex = alinea los elementos hijos en una sola fila (1 dimensión) */
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -104,6 +111,7 @@ header p {
 
 .sub-nav ul {
     display: flex;
+    /* flex-wrap: wrap = permite que los enlaces bajen a otra línea si no caben */
     flex-wrap: wrap;
     gap: 1.25rem;
     list-style: none;
@@ -131,13 +139,17 @@ header p {
 }
 
 .layout-body {
+    /* display: grid = organiza la maquetación en filas y columnas (2 dimensiones) */
     display: grid;
+    /* 1fr = 1 fracción del espacio disponible (en móvil usa 1 sola columna) */
     grid-template-columns: 1fr;
     gap: 1.25rem;
 }
 
+/* @media = regla adaptativa: solo aplica en pantallas de 768px o más (tablet/PC) */
 @media (min-width: 768px) {
     .layout-body {
+        /* Divide en 2 columnas: la principal 2,5 veces más ancha que la barra lateral */
         grid-template-columns: 2.5fr 1fr;
     }
 }
@@ -211,6 +223,7 @@ header p {
     width: 100%;
     height: 330px;
     border-radius: 0.75rem;
+    /* overflow: hidden = recorta los trozos de imagen que sobresalgan de las esquinas redondeadas */
     overflow: hidden;
     margin-bottom: 1.25rem;
     border: 1px solid var(--border-color);
@@ -219,6 +232,7 @@ header p {
 .img-banner img {
     width: 100%;
     height: 100%;
+    /* object-fit: cover = rellena el recuadro recortando bordes sobrantes sin deformar la foto */
     object-fit: cover;
     display: block;
 }
@@ -245,6 +259,7 @@ header p {
 
 .category-card {
     display: block;
+    /* position: relative = referencia para colocar el texto encima con position: absolute */
     position: relative;
     width: 100%;
     height: 170px;
@@ -266,6 +281,7 @@ header p {
 }
 
 .category-title {
+    /* position: absolute = coloca el texto flotando encima de la imagen */
     position: absolute;
     bottom: 0;
     left: 0;
@@ -277,6 +293,7 @@ header p {
     font-weight: 800;
     text-transform: uppercase;
     letter-spacing: 0.05em;
+    /* z-index: 2 = orden de capa para que el texto quede por delante de la foto */
     z-index: 2;
 }
 
@@ -327,6 +344,7 @@ footer a {
 }
 
 .feed-item {
+    /* inline-flex = contenedor Flexbox que se comporta en línea como texto */
     display: inline-flex;
     align-items: center;
     gap: 0.35rem;
@@ -343,6 +361,7 @@ footer a {
 .feed-item img {
     width: 18px;
     height: 18px;
+    /* object-fit: contain = ajusta el icono entero dentro del recuadro sin recortarlo */
     object-fit: contain;
     border-radius: 0.25rem;
     display: block;

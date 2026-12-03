@@ -1,24 +1,26 @@
-<!DOCTYPE html>
+<!DOCTYPE html> <!-- Avisa al navegador de que el archivo usa HTML5 -->
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8"> <!-- charset = juego de caracteres (permite tildes y la ñ) -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- viewport = adapta el ancho y escala en móvil y PC -->
     <title>CR7 — Palmarés Oficial</title>
-    <link id="theme-css" rel="stylesheet" href="estilos/oscuro.css">
+    <!-- rel = relación del archivo (hoja de estilos); href = ruta de destino -->
+    <link id="theme-css" rel="stylesheet" href="../estilos/oscuro.css">
     <link rel="alternate" type="application/rss+xml" title="RSS 2.0 - CR7" href="https://gopoda.github.io/Cr7-GOAT/sindicacion/rss.xml">
     <link rel="alternate" type="application/atom+xml" title="Atom 1.0 - CR7" href="https://gopoda.github.io/Cr7-GOAT/sindicacion/atom.xml">
     <script>
         (function() {
+            // URLSearchParams = lee los parámetros de la URL (?theme=light o ?theme=dark)
             var params = new URLSearchParams(window.location.search);
             var theme = params.get('theme');
             if (!theme) {
                 try { theme = localStorage.getItem('theme'); } catch(e) {}
             }
             if (theme === 'light') {
-                document.getElementById('theme-css').setAttribute('href', 'estilos/claro.css');
+                document.getElementById('theme-css').setAttribute('href', '../estilos/claro.css');
                 try { localStorage.setItem('theme', 'light'); } catch(e) {}
             } else if (theme === 'dark') {
-                document.getElementById('theme-css').setAttribute('href', 'estilos/oscuro.css');
+                document.getElementById('theme-css').setAttribute('href', '../estilos/oscuro.css');
                 try { localStorage.setItem('theme', 'dark'); } catch(e) {}
             }
         })();
@@ -39,8 +41,9 @@
         </header>
 
         <nav class="main-nav">
-            <ul>
-                <li><a href="index.html">Inicio</a></li>
+            <ul> <!-- ul = lista desordenada (con viñetas) -->
+                <!-- li = elemento de lista; a = ancla/enlace -->
+                <li><a href="../index.html">Inicio</a></li>
                 <li><a href="goles.html">Goles y Métricas</a></li>
                 <li><a href="palmares.html" class="active">Palmarés</a></li>
             </ul>
@@ -67,7 +70,8 @@
                 </section>
 
                 <div class="img-banner">
-                    <img src="imagenes/palmares1.jpg" alt="Champions League">
+                    <!-- src = ruta donde está guardada la foto -->
+                    <img src="../imagenes/palmares1.jpg" alt="Champions League">
                 </div>
 
                 <section id="seleccion" class="card-section">
@@ -80,7 +84,7 @@
                 </section>
 
                 <div class="img-banner">
-                    <img src="imagenes/palmares2.jpg" alt="Eurocopa Portugal">
+                    <img src="../imagenes/palmares2.jpg" alt="Eurocopa Portugal">
                 </div>
 
                 <section id="individuales" class="card-section">
@@ -96,7 +100,7 @@
                 </section>
 
                 <div class="img-banner">
-                    <img src="imagenes/palmares3.jpg" alt="Balones de Oro">
+                    <img src="../imagenes/palmares3.jpg" alt="Balones de Oro">
                 </div>
 
                 <section id="records" class="card-section">
@@ -115,22 +119,22 @@
 
             <aside class="sidebar">
                 <div class="widget category-widget">
-                    <a href="index.html" class="category-card">
-                        <img src="imagenes/cat_inicio.jpg" alt="Inicio">
+                    <a href="../index.html" class="category-card">
+                        <img src="../imagenes/cat_inicio.jpg" alt="Inicio">
                         <span class="category-title">Inicio</span>
                     </a>
                 </div>
 
                 <div class="widget category-widget">
                     <a href="goles.html" class="category-card">
-                        <img src="imagenes/cat_goles.jpg" alt="Goles y Métricas">
+                        <img src="../imagenes/cat_goles.jpg" alt="Goles y Métricas">
                         <span class="category-title">Goles y Métricas</span>
                     </a>
                 </div>
 
                 <div class="widget category-widget">
                     <a href="palmares.html" class="category-card">
-                        <img src="imagenes/cat_palmares.jpg" alt="Palmarés">
+                        <img src="../imagenes/cat_palmares.jpg" alt="Palmarés">
                         <span class="category-title">Palmarés</span>
                     </a>
                 </div>
@@ -157,22 +161,23 @@
                 </div>
 
                 <div class="widget category-widget">
+                    <!-- noopener noreferrer = seguridad al abrir enlaces externos en pestaña nueva -->
                     <a href="https://www.youtube.com/@cristiano" target="_blank" rel="noopener noreferrer" class="category-card">
-                        <img src="imagenes/youtube.jpg" alt="YouTube">
+                        <img src="../imagenes/youtube.jpg" alt="YouTube">
                         <span class="category-title">YouTube</span>
                     </a>
                 </div>
 
                 <div class="widget category-widget">
                     <a href="https://www.instagram.com/cristiano" target="_blank" rel="noopener noreferrer" class="category-card">
-                        <img src="imagenes/instagram.jpg" alt="Instagram">
+                        <img src="../imagenes/instagram.jpg" alt="Instagram">
                         <span class="category-title">Instagram</span>
                     </a>
                 </div>
 
                 <div class="widget category-widget">
                     <a href="https://x.com/cristiano" target="_blank" rel="noopener noreferrer" class="category-card">
-                        <img src="imagenes/twitter.jpg" alt="Twitter">
+                        <img src="../imagenes/twitter.jpg" alt="Twitter">
                         <span class="category-title">Twitter</span>
                     </a>
                 </div>
@@ -181,15 +186,15 @@
         </main>
 
         <footer>
-            <p>&copy; Registro Histórico CR7. Publicado en GitHub Pages.</p>
+            <p>&copy; Registro Histórico CR7. Publicado en GitHub Pages.</p> <!-- &copy; = símbolo © -->
             <div class="footer-feeds">
                 <a href="https://gopoda.github.io/Cr7-GOAT/sindicacion/rss.xml" type="application/rss+xml" target="_blank" class="feed-item">
                     <span>RSS</span>
-                    <img src="imagenes/rss.png" alt="Icono RSS" title="Suscribirse por RSS">
+                    <img src="../imagenes/rss.png" alt="Icono RSS" title="Suscribirse por RSS">
                 </a>
                 <a href="https://gopoda.github.io/Cr7-GOAT/sindicacion/atom.xml" type="application/atom+xml" target="_blank" class="feed-item">
                     <span>Atom</span>
-                    <img src="imagenes/atom.png" alt="Icono Atom" title="Suscribirse por Atom">
+                    <img src="../imagenes/atom.png" alt="Icono Atom" title="Suscribirse por Atom">
                 </a>
             </div>
         </footer>
@@ -202,16 +207,17 @@
             var themeLink = document.getElementById('theme-css');
 
             function isLight() {
-                return themeLink.getAttribute('href') === 'estilos/claro.css';
+                return themeLink.getAttribute('href') === '../estilos/claro.css';
             }
 
             function setTheme(light) {
                 var mode = light ? 'light' : 'dark';
-                themeLink.setAttribute('href', light ? 'estilos/claro.css' : 'estilos/oscuro.css');
+                themeLink.setAttribute('href', light ? '../estilos/claro.css' : '../estilos/oscuro.css');
                 try { localStorage.setItem('theme', mode); } catch(e) {}
                 try {
                     var url = new URL(window.location.href);
                     url.searchParams.set('theme', mode);
+                    // history.replaceState = cambia ?theme= en la barra de direcciones sin recargar la página
                     window.history.replaceState(null, '', url.toString());
                 } catch(e) {}
                 if (switchEl) switchEl.checked = light;
@@ -224,6 +230,7 @@
                 });
             }
 
+            // pageshow (persisted) = sincroniza el botón si vuelves atrás con las flechas del navegador
             window.addEventListener('pageshow', function(e) {
                 if (e.persisted) {
                     var saved = null;
@@ -234,6 +241,7 @@
                 }
             });
 
+            // Añade ?theme= automáticamente a los enlaces internos para mantener el tema entre páginas
             document.addEventListener('click', function(e) {
                 var link = e.target.closest('a[href]');
                 if (!link) return;
